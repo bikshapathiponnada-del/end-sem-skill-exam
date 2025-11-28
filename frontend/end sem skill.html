@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Details</title>
+  <style>
+    .card {
+      width: 300px;
+      margin: 40px auto;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      text-align: center;
+      font-family: Arial;
+    }
+    img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <img src="profile.jpg" alt="Profile Image">
+
+  <h2 id="name"></h2>
+  <p><strong>Roll Number:</strong> <span id="roll"></span></p>
+  <p><strong>Department:</strong> <span id="dept"></span></p>
+</div>
+
+<script>
+  const student = {
+    name: "John Doe",
+    rollNumber: "21CS101",
+    department: "Computer Science"
+  };
+
+  document.getElementById("name").textContent = student.name;
+  document.getElementById("roll").textContent = student.rollNumber;
+  document.getElementById("dept").textContent = student.department;
+</script>
+
+</body>
+</html>
